@@ -1,0 +1,6 @@
+{
+  "name": "3D Cinematic Storyboard Generator",
+  "description": "Generate professional 3D cinematic storyboards for AI video creation with detailed image and video prompts using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
